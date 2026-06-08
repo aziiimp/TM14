@@ -26,7 +26,6 @@ class BarangAdapter(
         holder.tvNama.text = barang.nama_barang
         holder.tvKategori.text = barang.kategori
 
-        // Logika ketika salah satu data barang di-klik
         holder.itemView.setOnClickListener { onItemClick(barang) }
     }
 

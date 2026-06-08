@@ -9,4 +9,4 @@ data class Barang(
     val stok: Int,
     val harga: Int,
     val deskripsi: String
-) : Serializable // Digunakan agar data objek bisa dikirim antar Activity
+) : Serializable

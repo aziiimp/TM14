@@ -39,7 +39,6 @@ class MainActivity : AppCompatActivity() {
             Toast.makeText(this, "Koneksi Bermasalah: $pesanError", Toast.LENGTH_LONG).show()
         }
 
-        // Mulai ambil data dari REST API dosen
         viewModel.ambilDataDariAPI()
     }
 }

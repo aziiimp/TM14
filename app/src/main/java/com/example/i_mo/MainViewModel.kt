@@ -23,8 +23,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     val errorFetch: LiveData<String> get() = _errorFetch
 
     fun ambilDataDariAPI() {
-        // 1. PASTIKAN IP INI SESUAI DENGAN HASIL 'ipconfig' DI LAPTOP ANDA
-        // 2. PASTIKAN NAMA FOLDER 'imo' ATAU 'imo_api' SUDAH BENAR
         val urlAPI = "http://192.168.1.10/imo_api/barang.php"
 
         Log.d("IMo_DEBUG", "Menghubungi: $urlAPI")
@@ -53,7 +51,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private fun parseJSONData(response: JSONObject) {
         val dataList = ArrayList<Barang>()
         try {
-            // Jika PHP Anda tidak membungkus array dalam "data", sesuaikan di sini
             val arrayKey = "data"
             if (!response.has(arrayKey)) {
                 _errorFetch.value = "Kunci '$arrayKey' tidak ada di JSON"
